@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --color-primary: #1C1917;
+    --color-on-primary: #FFFFFF;
+    --color-secondary: #44403C;
+    --color-on-secondary: #FFFFFF;
+    --color-accent: #A16207;
+    --color-on-accent: #FFFFFF;
+    --color-background: #FAFAF9;
+    --color-foreground: #0C0A09;
+    --color-card: #FFFFFF;
+    --color-card-foreground: #0C0A09;
+    --color-muted: #E8ECF0;
+    --color-muted-foreground: #475569;
+    --color-border: #D6D3D1;
+    --color-destructive: #DC2626;
+    --color-on-destructive: #FFFFFF;
+    --color-ring: #1C1917;
+
+    --tea-green: #228B22;
+    --tea-brown: #8B4513;
+    --tea-amber: #A16207;
+    --tea-cream: #F5F0E1;
+    --tea-beige: #F5F5DC;
+    --tea-dark: #1C1917;
+
+    --organic-radius: 24px;
+    --shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.08);
+    --shadow-elevated: 0 16px 48px rgba(0, 0, 0, 0.12);
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Montserrat', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Selection colors */
+::selection {
+  background-color: var(--tea-amber);
+  color: white;
+}
