@@ -8,7 +8,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com">
@@ -66,7 +66,7 @@
             }
           },
           fontFamily: {
-            serif: ['Cormorant', 'Georgia', 'serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
             sans: ['Montserrat', 'system-ui', 'sans-serif'],
           },
           borderRadius: {
@@ -89,12 +89,13 @@
       font-family: 'Montserrat', system-ui, sans-serif;
     }
     h1, h2, h3, h4, h5, h6 {
-      font-family: 'Cormorant', Georgia, serif;
+      font-family: 'Playfair Display', Georgia, serif;
     }
     .tilt-card {
       transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
+    }
+    .tilt-card:hover {
       transform-style: preserve-3d;
-      perspective: 1000px;
     }
     .fade-up {
       opacity: 0;
@@ -1912,7 +1913,7 @@
       });
 
       card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+        card.style.transform = '';
       });
     });
 
